@@ -1,0 +1,8 @@
+Model,CV_ROC_AUC,Test_ROC_AUC,Accuracy,Precision,Recall,F1_Score
+Random Forest (Tuned),0.7986,0.8058,0.765,0.6857,0.4,0.5053
+SVM-RBF (Baseline),0.7965,0.8002,0.775,0.6923,0.45,0.5455
+Random Forest (Baseline),0.7909,0.802,0.775,0.6829,0.4667,0.5545
+Gradient Boosting (Tuned),0.7862,0.8014,0.795,0.7021,0.55,0.6168
+Logistic Regression (Tuned),0.7813,0.8055,0.725,0.5275,0.8,0.6358
+Gradient Boosting (Baseline),0.7782,0.7946,0.78,0.6667,0.5333,0.5926
+Logistic Regression (Baseline),0.7678,0.8064,0.79,0.68,0.5667,0.6182
